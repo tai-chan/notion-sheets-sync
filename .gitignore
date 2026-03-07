@@ -1,0 +1,9 @@
+# GAS Secrets
+secrets.gs
+
+# Local Environment
+.env
+.DS_Store
+node_modules/
+dist/
+clasp.json
